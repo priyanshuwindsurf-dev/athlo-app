@@ -1,3 +1,4 @@
+
 "use client";
 
 import Link from 'next/link';
@@ -9,13 +10,13 @@ export function BottomNav() {
   const pathname = usePathname();
 
   const navItems = [
-    { name: 'Home', icon: Home, href: '/home' },
+    { name: 'Home', icon: Home, href: '/' },
     { name: 'Recorded', icon: PlayCircle, href: '/recorded' },
     { name: 'Routine', icon: Calendar, href: '/routine' },
     { name: 'Profile', icon: User, href: '/profile' },
   ];
 
-  const hideNav = pathname === '/' || pathname === '/onboarding' || pathname === '/login' || pathname === '/signup';
+  const hideNav = pathname === '/onboarding' || pathname === '/login' || pathname === '/signup';
   if (hideNav) return null;
 
   return (

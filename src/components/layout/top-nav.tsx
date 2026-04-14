@@ -1,3 +1,4 @@
+
 "use client";
 
 import Link from 'next/link';
@@ -10,19 +11,19 @@ export function TopNav() {
   const pathname = usePathname();
 
   const navItems = [
-    { name: 'Home', icon: Home, href: '/home' },
+    { name: 'Home', icon: Home, href: '/' },
     { name: 'Recorded', icon: PlayCircle, href: '/recorded' },
     { name: 'Routine', icon: Calendar, href: '/routine' },
     { name: 'Profile', icon: User, href: '/profile' },
   ];
 
-  const hideNav = pathname === '/' || pathname === '/onboarding' || pathname === '/login' || pathname === '/signup';
+  const hideNav = pathname === '/onboarding' || pathname === '/login' || pathname === '/signup';
   if (hideNav) return null;
 
   return (
     <header className="hidden md:block sticky top-0 z-50 w-full bg-white/80 border-b border-border/40 backdrop-blur-lg">
       <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-        <Link href="/home" className="flex items-center gap-3 group shrink-0">
+        <Link href="/" className="flex items-center gap-3 group shrink-0">
           <div className="p-2 bg-primary rounded-xl group-hover:bg-accent transition-all duration-300 rotate-[-5deg] group-hover:rotate-0 shadow-lg shadow-primary/20">
             <Trophy className="h-6 w-6 text-white group-hover:text-primary transition-colors" />
           </div>

@@ -1,14 +1,22 @@
+
 "use client";
 
 import { useState } from 'react';
 import { User, Mail, Phone, Ruler, Weight, Award, Settings, ChevronRight, LogOut, Camera, Calendar, Star, ShieldCheck } from 'lucide-react';
 import Image from 'next/image';
+import { useRouter } from 'next/navigation';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 
 export default function ProfilePage() {
   const [isEditing, setIsEditing] = useState(false);
+  const router = useRouter();
+
+  const handleLogout = () => {
+    // Logic for logout would go here
+    router.push('/login');
+  };
 
   return (
     <div className="bg-background min-h-screen">
@@ -162,7 +170,10 @@ export default function ProfilePage() {
                 <ChevronRight className="h-6 w-6 text-muted-foreground" />
               </button>
 
-              <button className="w-full flex items-center justify-between p-8 hover:bg-destructive/5 text-destructive transition-all group">
+              <button 
+                onClick={handleLogout}
+                className="w-full flex items-center justify-between p-8 hover:bg-destructive/5 text-destructive transition-all group"
+              >
                 <div className="flex items-center gap-6">
                   <div className="p-4 bg-destructive/10 rounded-2xl group-hover:scale-110 transition-transform">
                     <LogOut className="h-6 w-6" />
