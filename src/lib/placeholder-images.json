@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-athletics",
+      "description": "Athlete sprinting on track",
+      "imageUrl": "https://picsum.photos/seed/athletics1/800/600",
+      "imageHint": "sprint track"
+    },
+    {
+      "id": "video-thumbnail-1",
+      "description": "Sprint start mechanics",
+      "imageUrl": "https://picsum.photos/seed/sprint1/600/400",
+      "imageHint": "sprint start"
+    },
+    {
+      "id": "video-thumbnail-2",
+      "description": "Long jump technique",
+      "imageUrl": "https://picsum.photos/seed/jump1/600/400",
+      "imageHint": "long jump"
+    },
+    {
+      "id": "video-thumbnail-3",
+      "description": "Hurdles training",
+      "imageUrl": "https://picsum.photos/seed/hurdles1/600/400",
+      "imageHint": "hurdles race"
+    },
+    {
+      "id": "video-thumbnail-4",
+      "description": "Endurance running",
+      "imageUrl": "https://picsum.photos/seed/running1/600/400",
+      "imageHint": "marathon running"
+    },
+    {
+      "id": "coach-1",
+      "description": "Coach profile",
+      "imageUrl": "https://picsum.photos/seed/coach1/200/200",
+      "imageHint": "fitness coach"
+    }
+  ]
 }
