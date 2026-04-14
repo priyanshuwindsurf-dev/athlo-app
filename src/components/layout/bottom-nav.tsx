@@ -15,12 +15,11 @@ export function BottomNav() {
     { name: 'Profile', icon: User, href: '/profile' },
   ];
 
-  // Don't show nav on auth pages or onboarding
   const hideNav = pathname === '/' || pathname === '/onboarding' || pathname === '/login' || pathname === '/signup';
   if (hideNav) return null;
 
   return (
-    <nav className="fixed bottom-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-lg border-t border-border/40 pb-safe shadow-2xl">
+    <nav className="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-lg border-t border-border/40 pb-safe shadow-2xl">
       <div className="flex justify-around items-center h-16 max-w-lg mx-auto px-4">
         {navItems.map((item) => {
           const isActive = pathname === item.href;
