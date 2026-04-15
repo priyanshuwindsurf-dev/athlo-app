@@ -18,8 +18,8 @@ export default function LoginPage() {
   };
 
   return (
-    <div className="flex flex-col min-h-screen bg-background">
-      <div className="max-w-7xl mx-auto w-full flex-1 flex flex-col md:flex-row items-stretch">
+    <div className="flex flex-col min-h-screen bg-background p-4 md:p-8">
+      <div className="max-w-7xl mx-auto w-full flex-1 flex flex-col md:flex-row items-stretch bg-white rounded-[3rem] overflow-hidden shadow-2xl border border-border/40">
         
         {/* Visual Side */}
         <div className="hidden md:flex md:w-1/2 relative overflow-hidden bg-primary items-center justify-center p-12">
@@ -40,9 +40,15 @@ export default function LoginPage() {
         </div>
 
         {/* Form Side */}
-        <div className="flex-1 flex flex-col justify-center px-8 md:px-20 py-12 bg-white md:rounded-r-[3rem]">
+        <div className="flex-1 flex flex-col justify-center px-8 md:px-20 py-12 md:rounded-r-[3rem]">
           <div className="mb-10">
-            <h2 className="text-3xl font-black text-foreground uppercase tracking-tighter mb-2">Sign In</h2>
+            <div className="md:hidden flex items-center gap-3 mb-6">
+               <div className="p-2 bg-primary rounded-xl">
+                 <Trophy className="h-6 w-6 text-white" />
+               </div>
+               <span className="font-black text-2xl italic text-primary uppercase tracking-wider">STRIDE</span>
+            </div>
+            <h2 className="text-3xl md:text-4xl font-black text-foreground uppercase tracking-tighter mb-2">Sign In</h2>
             <p className="text-muted-foreground font-medium">Access your personal training dashboard.</p>
           </div>
 

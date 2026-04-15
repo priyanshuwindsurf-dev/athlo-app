@@ -49,16 +49,26 @@ export default function OnboardingPage() {
                   <Check className="h-4 w-4 text-white" />
                 </div>
               </button>
-              
+
               <div className="p-5 border-2 border-border/50 rounded-2xl flex items-center justify-between opacity-40 grayscale pointer-events-none">
                 <div className="flex items-center gap-4">
                   <div className="h-12 w-12 bg-border rounded-xl flex items-center justify-center" />
                   <div className="text-left">
-                    <span className="block font-bold text-lg">Swimming</span>
+                    <span className="block font-bold text-lg">Cricket</span>
                     <span className="text-sm">Coming Soon</span>
                   </div>
                 </div>
               </div>
+              <div className="p-5 border-2 border-border/50 rounded-2xl flex items-center justify-between opacity-40 grayscale pointer-events-none">
+                <div className="flex items-center gap-4">
+                  <div className="h-12 w-12 bg-border rounded-xl flex items-center justify-center" />
+                  <div className="text-left">
+                    <span className="block font-bold text-lg">FootBall</span>
+                    <span className="text-sm">Coming Soon</span>
+                  </div>
+                </div>
+              </div>
+
             </div>
 
             <Button onClick={nextStep} className="w-full h-14 rounded-2xl text-lg font-bold mt-8">
@@ -68,7 +78,7 @@ export default function OnboardingPage() {
           </div>
         ) : (
           <div className="flex-1 flex flex-col">
-            <div className="mb-8">
+            <div className="mb-8 text-center">
               <h2 className="text-3xl font-bold mb-3">A Bit About You</h2>
               <p className="text-muted-foreground text-lg">Help us customize your training experience.</p>
             </div>
@@ -94,9 +104,26 @@ export default function OnboardingPage() {
                 </div>
               </div>
 
-              <div className="space-y-2">
-                <Label htmlFor="city">City / Pincode</Label>
-                <Input id="city" placeholder="New York, 10001" className="rounded-xl h-12 bg-secondary/50 border-none px-4" />
+              <div className="flex flex-col md:flex-row gap-4">
+                {/* City Input */}
+                <div className="flex-1 space-y-2">
+                  <Label htmlFor="city">City</Label>
+                  <Input
+                    id="city"
+                    placeholder="New York"
+                    className="rounded-xl h-12 bg-secondary/50 border-none px-4"
+                  />
+                </div>
+
+                {/* Pincode Input */}
+                <div className="flex-1 space-y-2">
+                  <Label htmlFor="pincode">Pincode</Label>
+                  <Input
+                    id="pincode"
+                    placeholder="10001"
+                    className="rounded-xl h-12 bg-secondary/50 border-none px-4"
+                  />
+                </div>
               </div>
 
               <div className="grid grid-cols-2 gap-4">
