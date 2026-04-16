@@ -5,8 +5,8 @@ import { TopNav } from '@/components/layout/top-nav';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'StrideAcademy | Athletics Learning',
-  description: 'Master athletics with structured video routines and coaching.',
+  title: 'Athlo | Athletics Mastery',
+  description: 'Master athletics with structured video routines and elite coaching.',
   viewport: 'width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0',
 };
 
@@ -25,7 +25,7 @@ export default function RootLayout({
       <body className="font-body antialiased bg-background text-foreground select-none overflow-x-hidden">
         <div className="flex flex-col min-h-screen bg-background">
           <TopNav />
-          <main className="flex-1 pb-20 md:pb-12">
+          <main className="flex-1 pb-16 md:pb-8">
             <div className="w-full h-full">
               {children}
             </div>

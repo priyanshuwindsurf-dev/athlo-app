@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState } from 'react';
@@ -18,45 +17,43 @@ export default function OnboardingPage() {
   const finish = () => router.push('/');
 
   return (
-    <div className="min-h-screen flex flex-col p-8 bg-white">
-      <div className="max-w-7xl mx-auto w-full flex-1 flex flex-col">
-        <div className="mb-12">
-          <Progress value={(step / 2) * 100} className="h-1.5" />
+    <div className="min-h-screen flex flex-col p-6 bg-white">
+      <div className="max-w-xl mx-auto w-full flex-1 flex flex-col">
+        <div className="mb-8">
+          <Progress value={(step / 2) * 100} className="h-1" />
         </div>
 
         {step === 1 ? (
           <div className="flex-1 flex flex-col">
-            <div className="mb-10">
-              <div className="h-16 w-16 bg-primary/10 rounded-2xl flex items-center justify-center mb-6">
-                <Activity className="h-8 w-8 text-primary" />
+            <div className="mb-8">
+              <div className="h-12 w-12 bg-primary/10 rounded-xl flex items-center justify-center mb-4">
+                <Activity className="h-6 w-6 text-primary" />
               </div>
-              <h2 className="text-3xl font-bold mb-3">Pick Your Sport</h2>
-              <p className="text-muted-foreground text-lg">Select the discipline you want to master.</p>
+              <h2 className="text-2xl font-black mb-1 uppercase tracking-tight">PICK YOUR SPORT</h2>
+              <p className="text-muted-foreground text-sm font-medium">Select your primary discipline.</p>
             </div>
 
-            <div className="flex-1 space-y-4">
-              <button className="w-full p-5 border-2 border-primary bg-primary/5 rounded-2xl flex items-center justify-between group transition-all">
-                <div className="flex items-center gap-4">
-                  <div className="h-12 w-12 bg-primary rounded-xl flex items-center justify-center">
-                    <Activity className="h-6 w-6 text-white" />
+            <div className="flex-1 space-y-3">
+              <button className="w-full p-4 border-2 border-primary bg-primary/5 rounded-2xl flex items-center justify-between group transition-all">
+                <div className="flex items-center gap-3">
+                  <div className="h-10 w-10 bg-primary rounded-xl flex items-center justify-center">
+                    <Activity className="h-5 w-5 text-white" />
                   </div>
                   <div className="text-left">
-                    <span className="block font-bold text-lg text-primary">Athletics</span>
-                    <span className="text-sm text-primary/70">Track & Field Excellence</span>
+                    <span className="block font-black text-sm text-primary uppercase">Athletics</span>
+                    <span className="text-[10px] text-primary/70 font-bold uppercase tracking-widest">Track & Field</span>
                   </div>
                 </div>
-                <div className="h-6 w-6 rounded-full bg-primary flex items-center justify-center">
-                  <Check className="h-4 w-4 text-white" />
-                </div>
+                <Check className="h-5 w-5 text-primary" />
               </button>
 
-              <div className="p-5 border-2 border-border/50 rounded-2xl flex items-center justify-between opacity-40 grayscale pointer-events-none">
-                <div className="flex items-center gap-4">
-                  <div className="h-12 w-12 bg-border rounded-xl flex items-center justify-center" />
+              <div className="p-4 border border-border/50 rounded-2xl flex items-center justify-between opacity-30 grayscale pointer-events-none">
+                <div className="flex items-center gap-3">
+                  <div className="h-10 w-10 bg-secondary rounded-xl" />
                   <div className="text-left">
-                    <span className="block font-bold text-lg">Cricket</span>
-                    <span className="text-sm">Coming Soon</span>
-                  </div>
+                    <span className="block font-black text-sm uppercase">Cricket</span>
+                    <span className="text-[10px] font-bold uppercase tracking-widest">Coming Soon</span>
+                    </div>
                 </div>
               </div>
               <div className="p-5 border-2 border-border/50 rounded-2xl flex items-center justify-between opacity-40 grayscale pointer-events-none">
@@ -68,37 +65,36 @@ export default function OnboardingPage() {
                   </div>
                 </div>
               </div>
-
             </div>
 
-            <Button onClick={nextStep} className="w-full h-14 rounded-2xl text-lg font-bold mt-8">
+            <Button onClick={nextStep} className="w-full h-12 rounded-xl text-sm font-black uppercase mt-6">
               Continue
-              <ChevronRight className="ml-2 h-5 w-5" />
+              <ChevronRight className="ml-1 h-4 w-4" />
             </Button>
           </div>
         ) : (
           <div className="flex-1 flex flex-col">
-            <div className="mb-8 text-center">
-              <h2 className="text-3xl font-bold mb-3">A Bit About You</h2>
-              <p className="text-muted-foreground text-lg">Help us customize your training experience.</p>
+            <div className="mb-6 text-center">
+              <h2 className="text-2xl font-black mb-1 uppercase tracking-tight">VITALS</h2>
+              <p className="text-muted-foreground text-sm font-medium">Help us customize your Athlo experience.</p>
             </div>
 
-            <div className="flex-1 space-y-6 overflow-y-auto no-scrollbar pb-8">
-              <div className="grid grid-cols-2 gap-4">
-                <div className="space-y-2">
-                  <Label htmlFor="age">Age</Label>
-                  <Input id="age" type="number" placeholder="20" className="rounded-xl h-12 bg-secondary/50 border-none px-4" />
+            <div className="flex-1 space-y-4">
+              <div className="grid grid-cols-2 gap-3">
+                <div className="space-y-1.5">
+                  <Label htmlFor="age" className="text-[10px] font-black uppercase tracking-widest">Age</Label>
+                  <Input id="age" type="number" placeholder="20" className="rounded-lg h-10 bg-secondary/50 border-none px-3 text-sm font-bold" />
                 </div>
-                <div className="space-y-2">
-                  <Label>Gender</Label>
-                  <RadioGroup defaultValue="male" className="flex h-12 gap-4 items-center">
-                    <div className="flex items-center space-x-2">
-                      <RadioGroupItem value="male" id="male" />
-                      <Label htmlFor="male">Male</Label>
+                <div className="space-y-1.5">
+                  <Label className="text-[10px] font-black uppercase tracking-widest">Gender</Label>
+                  <RadioGroup defaultValue="male" className="flex h-10 gap-3 items-center">
+                    <div className="flex items-center space-x-1">
+                      <RadioGroupItem value="male" id="male" className="h-3.5 w-3.5" />
+                      <Label htmlFor="male" className="text-xs">Male</Label>
                     </div>
-                    <div className="flex items-center space-x-2">
-                      <RadioGroupItem value="female" id="female" />
-                      <Label htmlFor="female">Female</Label>
+                    <div className="flex items-center space-x-1">
+                      <RadioGroupItem value="female" id="female" className="h-3.5 w-3.5" />
+                      <Label htmlFor="female" className="text-xs">Female</Label>
                     </div>
                   </RadioGroup>
                 </div>
@@ -138,9 +134,9 @@ export default function OnboardingPage() {
               </div>
             </div>
 
-            <Button onClick={finish} className="w-full h-14 rounded-2xl text-lg font-bold mt-4 shadow-lg shadow-primary/25">
+            <Button onClick={finish} className="w-full h-12 rounded-xl text-sm font-black uppercase mt-6 shadow-lg shadow-primary/20">
               Get Started
-              <Check className="ml-2 h-5 w-5" />
+              <Check className="ml-1.5 h-4 w-4" />
             </Button>
           </div>
         )}
